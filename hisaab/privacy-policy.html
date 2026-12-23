@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hisaab Privacy Policy</title>
+<meta name="description" content="What Hisaab, the expense manager, keeps on your phone, the little it sends, and how to delete it.">
+<meta name="theme-color" content="#0E7C86">
+<style>
+  /* Tokens are the Hisaab palette (ui/theme/Theme.kt in the app),
+     so the page looks like the app that links to it. System fonts only: the
+     policy says the page loads nothing from anywhere else. */
+  :root {
+    color-scheme: light dark;
+    --page: #F4FAFA; --card: #FFFFFF; --line: #DDF2F3; --track: #E6F2F3;
+    --ink: #10292C; --muted: #4E6567; --soft: #6A8183;
+    --teal: #0E7C86; --teal-raised: #0B6670; --mint: #7FE0C4; --mint-soft: #DDF5EE;
+    --on-teal-muted: #CDEBEC; --link: #0B6670;
+    --warn-soft: #FCEFD9; --warn-ink: #5C2F04;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --page: #081719; --card: #0F2326; --line: #1E3A3E; --track: #15302F;
+      --ink: #E6F2F3; --muted: #A9C4C6; --soft: #8FA9AB;
+      --mint-soft: #133A33; --link: #7FE0C4;
+      --warn-soft: #3A2A14; --warn-ink: #F6D9AE;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--page); color: var(--ink);
+    font: 400 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 32px 16px 64px; }
+
+  .hero {
+    position: relative; overflow: hidden; background: var(--teal); color: #FFFFFF;
+    border-radius: 32px; padding: 28px 28px 30px; margin-bottom: 16px;
+  }
+  .hero::after {
+    content: ""; position: absolute; right: -70px; top: -70px; width: 240px; height: 240px;
+    border-radius: 50%; background: var(--teal-raised); opacity: 0.7; pointer-events: none;
+  }
+  .brand { position: relative; z-index: 1; display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .brand .mark {
+    width: 40px; height: 40px; border-radius: 12px; background: var(--mint); color: #10292C;
+    display: grid; place-items: center; font-weight: 800; font-size: 22px; line-height: 1; transform: rotate(-6deg);
+  }
+  .brand span { font-weight: 700; font-size: 20px; letter-spacing: -0.4px; }
+  .hero > *:not(.brand) { position: relative; z-index: 1; }
+  .eyebrow { font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--on-teal-muted); margin: 0 0 10px; font-weight: 600; }
+  .hero h1 { font-size: 40px; line-height: 1.05; letter-spacing: -1.2px; margin: 0 0 12px; }
+  .hero p { margin: 0; color: var(--on-teal-muted); }
+  .updated {
+    display: inline-block; margin-top: 18px; padding: 4px 12px; border-radius: 999px;
+    background: var(--mint); color: #10292C; font-size: 13px; font-weight: 600;
+  }
+
+  main { background: var(--card); border: 1px solid var(--line); border-radius: 28px; padding: 28px; }
+  h2 { font-size: 22px; letter-spacing: -0.4px; line-height: 1.25; margin: 40px 0 12px; display: flex; align-items: center; gap: 12px; }
+  h2 .num {
+    flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--teal); color: #FFFFFF;
+    display: grid; place-items: center; font-size: 14px; font-weight: 700; letter-spacing: 0;
+  }
+  h3 { font-size: 17px; margin: 24px 0 8px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; background: var(--track); padding: 1px 6px; border-radius: 6px; }
+
+  .box { background: var(--mint-soft); border-radius: 20px; padding: 16px 18px; margin: 16px 0; }
+  .box.warn { background: var(--warn-soft); color: var(--warn-ink); }
+  .box p:last-child, .box ul:last-child { margin-bottom: 0; }
+
+  .table { overflow-x: auto; margin: 12px 0 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 520px; }
+  th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 10px 12px; vertical-align: top; }
+  th { background: var(--track); font-weight: 600; }
+
+  footer {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
+    margin-top: 24px; padding: 0 4px; color: var(--soft); font-size: 13px;
+  }
+
+  @media (max-width: 600px) {
+    .hero { padding: 24px 20px 26px; border-radius: 26px; }
+    .hero h1 { font-size: 32px; }
+    main { padding: 20px 16px; border-radius: 22px; }
+    h2 { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="brand"><div class="mark" aria-hidden="true">H</div><span>Hisaab</span></div>
+  <p class="eyebrow">Legal &middot; TSolutions DWC LLC</p>
+  <h1>Privacy Policy</h1>
+  <p>What Hisaab keeps on your phone, the little it sends, and how to delete it.</p>
+  <span class="updated">Last updated: December 23, 2026</span>
+</header>
+
+<main>
+<p>This policy applies to the Hisaab expense manager for Android ("Hisaab", "we", "us", "our"), published on Google Play by TSolutions DWC LLC under the package name <code>com.tsolutions.hisaab</code>. Hisaab is a money diary: you record what you spend and earn, keep track of your cards and wallets, scan receipts and keep an udhaar (owe and lend) ledger with the people you deal with.</p>
+
+<p>By using Hisaab you agree to the collection and use of information in accordance with this Privacy Policy. If you do not agree, please do not use the application.</p>
+
+<div class="box">
+<p><strong>In short.</strong> Hisaab has <strong>no sign-up and no account</strong>. Your money data — spending, income, accounts, receipts, notification text, people and udhaar — is kept <strong>only on your phone</strong>, and we never receive it. There is <strong>no advertising</strong>. What leaves your phone is crash reports, anonymous usage events that never include amounts, shops, names, phone numbers or message text (and that you can switch off), and what Google Play and RevenueCat need to sell and verify Hisaab Pro. We do not sell your data.</p>
+</div>
+
+<h2><span class="num">1</span>Information we collect</h2>
+
+<h3>Your money data — kept on your phone</h3>
+<p>Everything you record is stored in a private database inside the app's own storage on your phone:</p>
+<ul>
+  <li>Money moves: expenses, income and transfers, with their amount, currency, date, category, account, shop or merchant name and any note you write.</li>
+  <li>Accounts: the names you give your cards, banks, wallets and cash, their type, opening balance, the last four digits or a masked phone number if you add them, and for credit cards the limit, statement day and due day.</li>
+  <li>Categories you add or rename, and the shop-to-category choices Hisaab learns from you.</li>
+  <li>Receipt photos, if you scan receipts: a compressed copy of the photo, kept inside the app and linked to its money move.</li>
+  <li>Udhaar: the people you add (a name, and a phone number if you give one), what they owe you or you owe them, repayments and notes.</li>
+  <li>Your settings: currency, theme, app lock, reminders and similar choices.</li>
+</ul>
+<p><strong>We never receive this data, cannot see it, and hold no copy of it.</strong> Hisaab has no server for your money data. Android's automatic cloud backup is set to <strong>leave it out</strong>, so the system does not copy it to Google either; a direct phone-to-phone transfer (by cable or nearby Wi-Fi, nothing uploaded) does bring it to your new phone. The only other copies are the files you choose to make (section 4).</p>
+
+<h3>Currency and region</h3>
+<p>When you first open Hisaab it reads your phone's country — from the SIM, the mobile network or the phone's language settings — to suggest a currency and a list of banks and wallets for that country. This happens on the phone and is never sent anywhere. You can change the currency at any time in <em>Settings › Appearance &amp; region</em>.</p>
+
+<h3>Auto-capture from notifications — optional</h3>
+<p>Auto-capture is available for supported banks and wallets in Pakistan, with more coming. It is <strong>off until you allow it</strong>: Hisaab first explains what it does, then sends you to Android's own <em>Notification access</em> screen.</p>
+<ul>
+  <li>With access on, Hisaab looks only at notifications from <strong>known bank and wallet apps</strong>, and at bank text messages as they appear in your messaging app's notifications. Every other app's notifications are ignored and never stored.</li>
+  <li>For a money message, Hisaab reads the amount, whether money went in or out, the shop and the card or account, and adds a money move to the account you turned auto-capture on for. Money messages it cannot place are kept in a <em>Needs a look</em> list for you to add or dismiss. One-time codes, promotions and failed payments are ignored.</li>
+  <li>All of this happens <strong>on your phone</strong>. Notification text is never sent to us or anyone else.</li>
+  <li>Hisaab does not ask for permission to read your SMS inbox.</li>
+</ul>
+<p>You can switch it off at any time in Android's <em>Notification access</em> settings.</p>
+
+<h3>Receipt scanning</h3>
+<p>Receipts are read with Google's <strong>ML Kit</strong> text recognition, with its model inside the app, so the text is read <strong>entirely on your phone</strong>. The photo and its text are never sent to us or to Google. ML Kit may send Google limited technical data about how it is performing, such as device model, operating system, app version and performance measurements; it does not include your photos or their text.</p>
+
+<h3>Crash reports</h3>
+<p>Hisaab uses <strong>Firebase Crashlytics</strong> to tell us when the app crashes so we can fix it. A crash report holds the technical details of the crash (where in the code it happened), the device model, Android version, app version and a random identifier for this installation. <strong>It never includes your money data</strong>, notification text, receipts or the names of people you add.</p>
+
+<h3>Usage data — optional</h3>
+<p>Hisaab uses <strong>PostHog</strong> to understand which features help, so we can improve them. It is <strong>on by default and can be switched off at any time</strong> in <em>Settings › Privacy › Share anonymous usage</em>; once off, nothing more is sent.</p>
+<ul>
+  <li><strong>What is sent:</strong> which screens are opened and which actions are taken — for example "a money move was added by hand", "a receipt was scanned", "notification access was granted", "the Pro screen was opened" — with counts, yes/no answers and categories such as the kind of money move; your currency code; the app version; and basic device information such as the operating system, device model and screen size.</li>
+  <li><strong>What is never sent:</strong> amounts, balances, shop or merchant names, notes, account names or card digits, receipt photos or their text, notification or message text, or the names and phone numbers of people you add.</li>
+  <li><strong>No session recordings.</strong> Hisaab does not record your screen.</li>
+  <li><strong>Identifier:</strong> the data is tied to a random identifier that PostHog generates for this installation — not your name, email, device hardware ID or advertising ID. Hisaab does not build a profile of you.</li>
+</ul>
+
+<h3>Purchase information</h3>
+<p>Hisaab is free to use, with an optional <strong>Hisaab Pro</strong> (a monthly or yearly subscription, or a one-time lifetime purchase). Purchases are made through <strong>Google Play</strong> and verified through <strong>RevenueCat</strong>. RevenueCat assigns your installation a random, anonymous identifier — it is not linked to your name or email — and receives which plan you bought, whether it is active, and when it renews or ends, along with basic device and app information. <strong>We never receive your card or payment details</strong>; those stay with Google. Your plan is remembered on the phone so Hisaab works offline.</p>
+
+<h3>When you contact us</h3>
+<p>If you email us, we receive your email address and what you write. We use it only to reply and to deal with your request, keep it for as long as we need to help you, and delete it on request.</p>
+
+<h2><span class="num">2</span>What we do not collect</h2>
+<ul>
+  <li>No account, email address or password is ever asked for.</li>
+  <li>No advertising and no advertising ID.</li>
+  <li>No location. The country is read from your SIM, network or language settings, on the phone only (section 1).</li>
+  <li>No access to your SMS inbox, photo library, files, microphone or your full contact list. When you pick a contact for udhaar, Android's own contact picker shares only the one contact you choose, and Hisaab copies just that person's name and number.</li>
+  <li>No push notifications from a server and no push token. Due-date reminders are created by the app on your phone.</li>
+  <li>We do not sell, rent or trade any information.</li>
+</ul>
+
+<h2><span class="num">3</span>Permissions and why Hisaab needs them</h2>
+<div class="table">
+<table>
+<thead><tr><th>Permission</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td><strong>Notification access</strong></td><td>Only if you turn on auto-capture: to read money notifications from known bank and wallet apps on the phone (section 1). Granted on Android's own settings screen, and you can take it back there.</td></tr>
+<tr><td><strong>Camera</strong></td><td>To scan receipts. Asked the first time you open the scanner. Photos are read on the phone and kept inside the app; you can also add a money move without one.</td></tr>
+<tr><td><strong>Notifications</strong></td><td>To tell you when a money move was added automatically (with Undo), and to remind you before a credit card's due date if you turn that on.</td></tr>
+<tr><td><strong>Fingerprint, face or screen lock</strong></td><td>Only if you turn on app lock, to open Hisaab with your phone's own lock. Hisaab never sees your fingerprint, face or PIN; Android checks it. While app lock is on, Hisaab's screen is hidden from screenshots and the recent-apps view.</td></tr>
+<tr><td><strong>Run at startup, keep the phone awake briefly, foreground service</strong></td><td>Added by Android's scheduling library (WorkManager) so credit card due-date reminders still run after the phone restarts. They work on the phone and send nothing.</td></tr>
+<tr><td><strong>Internet and network state</strong></td><td>To buy, restore and check Hisaab Pro, and to send crash reports and (unless you switch it off) usage data. Recording money never needs a connection.</td></tr>
+<tr><td><strong>Google Play billing</strong></td><td>To offer the optional Hisaab Pro.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2><span class="num">4</span>Backups, exports and reminders</h2>
+<p>These features move your data only where <strong>you</strong> send it:</p>
+<ul>
+  <li><strong>Export (CSV).</strong> Saves your money moves as a spreadsheet file in a place you choose with the Android file picker.</li>
+  <li><strong>Back up everything (Hisaab Pro).</strong> Saves all your Hisaab data to one file, in a place you choose with the Android file picker — your phone's storage, Google Drive or another provider you have installed. The file is <strong>not encrypted</strong>, so a forgotten password can never lock you out of your only copy; keep it somewhere safe. Receipt photos stay on the phone and are not included. Who can see the file depends on where you save it, and that provider's privacy policy applies. <em>Restore from a backup</em> reads a file you pick in the same way.</li>
+  <li><strong>WhatsApp reminders.</strong> When you remind someone about udhaar, Hisaab opens WhatsApp (or the share sheet) with a message you can edit, addressed to the number you saved for them. Nothing is sent unless you tap send, and WhatsApp's or the chosen app's privacy policy then applies.</li>
+</ul>
+
+<h2><span class="num">5</span>Who we share information with</h2>
+<p>We do not share your money data with anyone, because we do not have it. The services below receive only what is described in section 1:</p>
+<div class="table">
+<table>
+<thead><tr><th>Provider</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td><strong>Google Play</strong></td><td>Distributing the app and processing payments for Hisaab Pro. <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</td></tr>
+<tr><td><strong>RevenueCat</strong></td><td>Verifying and restoring Hisaab Pro, using an anonymous identifier. <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.</td></tr>
+<tr><td><strong>Google Firebase Crashlytics</strong></td><td>Crash reports, as described in section 1. <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>.</td></tr>
+<tr><td><strong>PostHog</strong></td><td>Anonymous usage events, as described in section 1, processed in the United States. Optional — off in <em>Settings › Privacy</em>. <a href="https://posthog.com/privacy">PostHog Privacy Policy</a>.</td></tr>
+<tr><td><strong>Google ML Kit</strong></td><td>On-device receipt reading; may report performance diagnostics as described in section 1.</td></tr>
+</tbody>
+</table>
+</div>
+<p>We may also disclose information if required to by law, though for your money data there is nothing on our side to disclose.</p>
+
+<h2><span class="num">6</span>How long data is kept, and how to delete it</h2>
+<ul>
+  <li><strong>Your money data</strong> stays on your phone until you delete it. You can edit or delete any money move, account, category or person in the app. <strong>Uninstalling Hisaab, or clearing its storage in Android Settings, permanently erases everything</strong> — we cannot recover it, so make a backup first if you want to keep it. Because we never hold a copy, there is nothing you need to ask us to delete.</li>
+  <li><strong>Backup and export files</strong> stay wherever you saved them until you delete them there.</li>
+  <li><strong>Crash reports</strong> are kept by Firebase Crashlytics for a limited period (about 90 days) and then deleted.</li>
+  <li><strong>Usage data</strong> is kept in PostHog for a limited period and then deleted. Switching off <em>Share anonymous usage</em> stops anything new being sent. Because it is tied only to a random identifier, we cannot look it up by your name; to have it deleted, email us and we will help you find your installation's data.</li>
+  <li><strong>Purchase records</strong> are kept by Google Play and RevenueCat for as long as needed to honour and restore your purchase and to meet tax and accounting obligations. You can manage or cancel a subscription in Google Play under <em>Payments &amp; subscriptions</em>.</li>
+  <li><strong>Emails you send us</strong> are kept for as long as we need them to help you, and deleted on request.</li>
+</ul>
+
+<h2><span class="num">7</span>Your rights</h2>
+<p>Depending on where you live, you may have the right to access, correct, delete or object to the processing of personal data about you. For data on your phone, you can exercise all of these directly in the app. For anything else described here, contact us at the address below and we will respond within a reasonable time. You may also complain to your local data-protection authority.</p>
+
+<h2><span class="num">8</span>Security</h2>
+<p>Your money data is held in Hisaab's private storage area, which Android keeps separate from other apps. You can require your fingerprint, face or phone PIN to open Hisaab. Everything Hisaab sends over the internet is encrypted with TLS.</p>
+<div class="box warn">
+<p>Because your money diary lives on your phone, <strong>the phone is what protects it</strong>. Use a screen lock, and keep a backup somewhere safe, because if the phone is lost or broken a backup file or a phone-to-phone transfer is the only way to get your data back.</p>
+</div>
+
+<h2><span class="num">9</span>Children</h2>
+<p>Hisaab is not directed to children under 13 (or the minimum age in your country). We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, contact us and we will delete it.</p>
+
+<h2><span class="num">10</span>Changes to this policy</h2>
+<p>We may update this policy as Hisaab changes. The new version will be posted on this page with a new "Last updated" date, and material changes will be noted in the app where appropriate. Continuing to use Hisaab after a change means you accept the revised policy.</p>
+
+<h2><span class="num">11</span>Contact</h2>
+<p>Questions about this policy or your data:</p>
+<p><strong>TSolutions DWC LLC</strong><br>Email: <a href="mailto:info@tsolutions-dwc.com">info@tsolutions-dwc.com</a><br>App support: <a href="mailto:support@tsolutions-dwc.com">support@tsolutions-dwc.com</a></p>
+</main>
+
+<footer><span>&copy; 2026 TSolutions DWC LLC &middot; Hisaab</span><span>This page loads no scripts, fonts or trackers.</span></footer>
+</div>
+</body>
+</html>
